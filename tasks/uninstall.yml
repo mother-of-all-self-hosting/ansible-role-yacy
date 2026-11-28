@@ -69,6 +69,7 @@
               {{ yacy_container_network }}
           register: yacy_network_deletion_result
           changed_when: yacy_container_network in yacy_network_deletion_result.stdout
+          failed_when: yacy_network_deletion_result.rc != 0 and 'not found' not in yacy_network_deletion_result.stderr
 
 - name: Check existence of YaCy local data path
   ansible.builtin.stat:
