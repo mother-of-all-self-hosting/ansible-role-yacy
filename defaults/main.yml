@@ -17,6 +17,8 @@ yacy_data_path: "{{ yacy_base_path }}/data"
 
 yacy_version: latest
 
+yacy_architecture: amd64
+
 yacy_uid: ""
 yacy_gid: ""
 
